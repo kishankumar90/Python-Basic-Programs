@@ -11,7 +11,7 @@ elif marks >=75 and marks <=89 :
 elif marks >=50 and marks <=74 :
     grade="C"
 else:
-    print("fail")
+    grade="fail"
 
 print(grade)
 
@@ -21,11 +21,11 @@ a=int(input("enter first number : "))
 b=int(input("enter second number : "))
 c=int(input("enter third number : "))
 
-if a>b and a >c :
+if a>=b and a>=c :
     print("a is greater.")
-elif b>a and b>c:
+elif b>=a and b>=c:
     print("b is greater.")
-elif c>a and c>b:
+elif c>=a and c>=b:
     print("c is greater.")
 
 else:
