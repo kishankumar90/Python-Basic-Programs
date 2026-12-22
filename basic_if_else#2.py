@@ -1,127 +1,74 @@
 
-# # 1. Check positive, negative, or zero
 
-# num = int(input("Enter a number: "))
+# 1.find student grade ...........
 
-# if num > 0:
-#     print("Number is positive.")
-# elif num < 0:
-#     print("Number is negative.")
-# else:
-#     print("Number is zero.")
+marks =int(input("enter your marks :"))
 
+if marks >= 90 and marks <=100:
+    grade="A"
+elif marks >=75 and marks <=89 :
+    grade="B"
+elif marks >=50 and marks <=74 :
+    grade="C"
+else:
+    print("fail")
 
-# # 2. Check even or odd
+print(grade)
 
-# num = int(input("Enter a number: "))
+# 2.Take three numbers and print the largest without using max().
 
-# if num % 2 == 0:
-#     print("Number is even.")
-# else:
-#     print("Number is odd.")
+a=int(input("enter first number : "))
+b=int(input("enter second number : "))
+c=int(input("enter third number : "))
 
+if a>b and a >c :
+    print("a is greater.")
+elif b>a and b>c:
+    print("b is greater.")
+elif c>a and c>b:
+    print("c is greater.")
 
-# # 3. Check voting eligibility
+else:
+    print("a,b and c are equal")
 
-# age = int(input("Enter your age: "))
+# 3.check leap year........................... 
 
-# if age >= 18:
-#     print("Eligible for voting.")
-# else:
-#     print("Not eligible for voting.")
+year =  int(input("enter year :"))
 
+if year%400==0:
+    print(year,"is leap year.")
 
-# # 4. Find the greater number
+elif year%100==0:
+    print(year,"is not leap year.")
 
-# a = int(input("Enter number a: "))
-# b = int(input("Enter number b: "))
+elif year%4==0:
+    print(year,"is leap year.")
+else:
+    print(year,"is not leap year")
 
-# if a > b:
-#     print("A is greater.")
-# elif b > a:
-#     print("B is greater.")
-# else:
-#     print("Both numbers are equal.")
+# 4.print the day of the week.........
 
+num =int(input("enter number (1 to 7) : "))
 
-# 5. Check vowel or consonant
+if num==1:
+    print("sunday")
+elif num==2:
+    print("monday")
+elif num==3:
+    print("tuesday")
+elif num==4:
+    print("wednesday")
+elif num==5:
+    print("thursday")
+elif num==6:
+    print("friday")
+elif num==7:
+    print("saturday")
+else:
+    print("invalid number ")
 
-# c = input("Enter a character: ").lower()
-
-# if len(c) == 1 and c.isalpha():
-#     if c in "aeiou":
-#         print("Character is vowel.")
-#     else:
-#         print("Character is consonant.")
-# else:
-#     print("Please enter a single alphabet.")
-
-# find student grade 
-
-# marks =int(input("enter your marks :"))
-
-# if marks >= 90 and marks <=100:
-#     grade="A"
-# elif marks >=75 and marks <=89 :
-#     grade="B"
-# elif marks >=50 and marks <=74 :
-#     grade="C"
-# else:
-#     print("fail")
-
-# print(grade)
-
-# Take three numbers and print the largest without using max().
-
-# a=int(input("enter first number : "))
-# b=int(input("enter second number : "))
-# c=int(input("enter third number : "))
-
-# if a>b and a >c :
-#     print("a is greater.")
-# elif b>a and b>c:
-#     print("b is greater.")
-# elif c>a and c>b:
-#     print("c is greater.")
-
-# else:
-#     print("a,b and c are equal")
-
-# check leap year........................... 
-
-# year =  int(input("enter year :"))
-
-# if year%400==0:
-#     print(year,"is leap year.")
-
-# elif year%100==0:
-#     print(year,"is not leap year.")
-
-# elif year%4==0:
-#     print(year,"is leap year.")
-# else:
-#     print(year,"is not leap year")
-
-# print the day of the week.........
-
-# num =int(input("enter number (1 to 7) : "))
-
-# if num==1:
-#     print("sunday")
-# elif num==2:
-#     print("monday")
-# elif num==3:
-#     print("tuesday")
-# elif num==4:
-#     print("wednesday")
-# elif num==5:
-#     print("thursday")
-# elif num==6:
-#     print("friday")
-# elif num==7:
-#     print("saturday")
-# else:
-#     print("invalid number ")
+#5. Take the three sides of a triangle 
+# and print whether it is equilateral, isosceles, or scalene.
 
 a = float(input("enter side a: "))
 b = float(input("enter side b: "))
